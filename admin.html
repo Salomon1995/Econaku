@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -61,6 +61,7 @@
         button:hover {
             background: #315c43;
         }
+
         /* Formulario de especies */
         #formulario-especie {
             margin-top: 20px;
@@ -106,53 +107,54 @@
         }
 
         /* Elementos que ocupan todo el ancho */
-        #form-especie > div:has(textarea),
+        #form-especie>div:has(textarea),
         #form-especie button,
         #habitats-especie {
             grid-column: 1 / -1;
         }
+
         /* Formulario de hábitats */
         #formularioHabitat {
-  	 	 margin-top: 20px;
-    	 	 padding: 25px;
-    	 	 border: 1px solid #dce7dd;
-    		 border-radius: 12px;
-    		 background: #ffffff;
-	}
+            margin-top: 20px;
+            padding: 25px;
+            border: 1px solid #dce7dd;
+            border-radius: 12px;
+            background: #ffffff;
+        }
 
-	#formularioHabitat h3 {
-   		 margin-top: 0;
-    		color: #315c43;
-    		margin-bottom: 20px;
-	}
+        #formularioHabitat h3 {
+            margin-top: 0;
+            color: #315c43;
+            margin-bottom: 20px;
+        }
 
-	#formularioHabitat label {
-  		display: block;
-    		font-weight: bold;
-    		margin: 12px 0 7px;
-    		color: #315c43;
-	}
+        #formularioHabitat label {
+            display: block;
+            font-weight: bold;
+            margin: 12px 0 7px;
+            color: #315c43;
+        }
 
-	#formularioHabitat input,
-	#formularioHabitat textarea {
-   		width: 100%;
-    		padding: 11px;
-    		border: 1px solid #cbd8ce;
-    		border-radius: 7px;
-    		font-size: 15px;
-    		font-family: Arial, sans-serif;
-	}
+        #formularioHabitat input,
+        #formularioHabitat textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #cbd8ce;
+            border-radius: 7px;
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+        }
 
-	#formularioHabitat textarea {
-   	 	min-height: 100px;
-    		resize: vertical;
-	}
+        #formularioHabitat textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
 
-	#formularioHabitat .acciones {
-    		margin-top: 18px;
-	}
+        #formularioHabitat .acciones {
+            margin-top: 18px;
+        }
 
-       /* Adaptación a celulares */
+        /* Adaptación a celulares */
         @media (max-width: 600px) {
             #form-especie {
                 grid-template-columns: 1fr;
@@ -163,114 +165,113 @@
             #habitats-especie {
                 grid-column: 1;
             }
-         }
-         
-/* ===== GESTIÓN DE ADMINISTRADORES ===== */
+        }
 
-         .admin-formulario {
-    		margin-top: 20px;
-    		padding: 20px;
-   	 	background-color: #f7faf6;
-    		border: 1px solid #dce8dc;
-    		border-radius: 12px;
-	 }
+        /* ===== GESTIÓN DE ADMINISTRADORES ===== */
 
-         .admin-formulario h3 {
-                color: #315c43;
-    		margin-top: 0;
-    		margin-bottom: 18px;
-	}
+        .admin-formulario {
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #f7faf6;
+            border: 1px solid #dce8dc;
+            border-radius: 12px;
+        }
 
-	.admin-formulario label {
-    		display: block;
-    		margin-top: 12px;
-    		margin-bottom: 6px;
-    		font-weight: 600;
-    		color: #315c43;
-	}
+        .admin-formulario h3 {
+            color: #315c43;
+            margin-top: 0;
+            margin-bottom: 18px;
+        }
 
-	.admin-formulario input {
-    		width: 100%;
-    		padding: 11px;
-    		border: 1px solid #cbd8cc;
-    		border-radius: 8px;
-    		box-sizing: border-box;
-    		font-size: 15px;
-	}
+        .admin-formulario label {
+            display: block;
+            margin-top: 12px;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #315c43;
+        }
 
-	.admin-formulario input:focus {
-    		outline: none;
-    		border-color: #477b58;
-    		box-shadow: 0 0 0 3px rgba(71, 123, 88, 0.15);
-	}
+        .admin-formulario input {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #cbd8cc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
 
-	#lista-administradores {
-    		margin-top: 25px;
-	}
+        .admin-formulario input:focus {
+            outline: none;
+            border-color: #477b58;
+            box-shadow: 0 0 0 3px rgba(71, 123, 88, 0.15);
+        }
 
-	#lista-administradores h3 {
-    		color: #315c43;
-    		margin-bottom: 15px;
-	}
+        #lista-administradores {
+            margin-top: 25px;
+        }
 
-	.tarjeta-admin {
-    		background: #ffffff;
-    		border: 1px solid #dce8dc;
-    		border-left: 5px solid #477b58;
-    		border-radius: 10px;
-    		padding: 16px;
-    		margin-bottom: 12px;
-    		box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
-	}
+        #lista-administradores h3 {
+            color: #315c43;
+            margin-bottom: 15px;
+        }
 
-	.tarjeta-admin h4 {
-    		color: #315c43;
-    		margin: 0 0 8px;
-	}
+        .tarjeta-admin {
+            background: #ffffff;
+            border: 1px solid #dce8dc;
+            border-left: 5px solid #477b58;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        }
 
-	.tarjeta-admin p {
-    		color: #59675c;
-    		margin: 5px 0;
-	}
+        .tarjeta-admin h4 {
+            color: #315c43;
+            margin: 0 0 8px;
+        }
 
-	.admin-acciones {
-    		display: flex;
-    		flex-wrap: wrap;
-    		gap: 10px;
-    		margin-top: 15px;
-	}
+        .tarjeta-admin p {
+            color: #59675c;
+            margin: 5px 0;
+        }
 
-	.admin-acciones button {
-    		flex: 1;
-    		min-width: 140px;
-	}
+        .admin-acciones {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
 
-	@media (max-width: 600px) {
-    		.admin-formulario {
-        		padding: 15px;
-    		}
+        .admin-acciones button {
+            flex: 1;
+            min-width: 140px;
+        }
 
-    		.admin-acciones {
-        		flex-direction: column;
-    		}
+        @media (max-width: 600px) {
+            .admin-formulario {
+                padding: 15px;
+            }
 
-    		.admin-acciones button {
-        		width: 100%;
-    		}
-	}
+            .admin-acciones {
+                flex-direction: column;
+            }
 
+            .admin-acciones button {
+                width: 100%;
+            }
+        }
     </style>
 </head>
 
 <body>
 
     <header>
-       <h1>Panel de administración</h1>
-       <p>Econaku | Gestión del catálogo</p>
+        <h1>Panel de administración</h1>
+        <p>Econaku | Gestión del catálogo</p>
 
-       <button onclick="window.location.href='Econaku.html'">
+        <button onclick="window.location.href='Econaku.html'">
             Volver a Econaku
-       </button>
+        </button>
     </header>
 
     <main>
@@ -283,97 +284,142 @@
         <section class="panel">
             <h2>Gestión de especies</h2>
             <div class="acciones">
-               <button onclick="mostrarFormularioEspecie()">
+                <button onclick="mostrarFormularioEspecie()">
                     Registrar especie
-               </button>
-               <button onclick="consultarEspecies()">
-                     Consultar especies
-               </button>
+                </button>
+                <button onclick="consultarEspecies()">
+                    Consultar especies
+                </button>
             </div>
 
-<div id="contenido-especies"></div>
-<div id="formulario-especie" class="panel" style="display: none;">
-    <h2 id="titulo-formulario">Registrar nueva especie</h2>
+            <div id="contenido-especies"></div>
+            <div id="formulario-especie" class="panel" style="display: none;">
+                <h2 id="titulo-formulario">Registrar nueva especie</h2>
 
-    <form id="form-especie">
+                <form id="form-especie">
 
-    <div>
-        <label for="codigo-especie">Código:</label>
-        <input type="text" id="codigo-especie" required>
-    </div>
+                    <div>
+                        <label for="codigo-especie">Código:</label>
+                        <input type="text" id="codigo-especie" required>
+                    </div>
 
-    <div>
-        <label for="nombre-especie">Nombre común:</label>
-        <input type="text" id="nombre-especie" required>
-    </div>
+                    <div>
+                        <label for="nombre-especie">Nombre común:</label>
+                        <input type="text" id="nombre-especie" required>
+                    </div>
 
-    <div>
-        <label for="cientifico-especie">Nombre científico:</label>
-        <input type="text" id="cientifico-especie">
-    </div>
+                    <div>
+                        <label for="cientifico-especie">Nombre científico:</label>
+                        <input type="text" id="cientifico-especie">
+                    </div>
 
-    <div>
-        <label for="categoria-especie">Categoría:</label>
-        <select id="categoria-especie" required>
-            <option value="">Seleccionar categoría</option>
-            <option value="flora">Flora</option>
-            <option value="fauna">Fauna</option>
-            <option value="hongos">Hongos</option>
-        </select>
-    </div>
+                    <div>
+                        <label for="categoria-especie">Categoría:</label>
+                        <select id="categoria-especie" required>
+                            <option value="">Seleccionar categoría</option>
+                            <option value="flora">Flora</option>
+                            <option value="fauna">Fauna</option>
+                            <option value="hongos">Hongos</option>
+                        </select>
+                    </div>
 
-    <div>
-    <label for="rareza-especie">Rareza:</label>
-    <select id="rareza-especie" required>
-        <option value="">Seleccionar rareza</option>
-        <option value="comun">Común</option>
-        <option value="poco_comun">Poco común</option>
-        <option value="rara">Rara</option>
-        <option value="muy_rara">Muy rara</option>
-    </select>
-    </div>
+                    <div>
+                        <label for="tipo-coleccion">Tipo de colección:</label>
+                        <select id="tipo-coleccion" required>
+                            <option value="normal" selected>Normal</option>
+                            <option value="invasora">Invasora</option>
+                            <option value="fosil">Fósil</option>
+                        </select>
+                    </div>
 
-    <div>
-        <label for="imagen-especie">URL de imagen:</label>
-	<input type="url" id="imagen-especie">
+                    <div>
+                        <label for="rareza-especie">Rareza:</label>
+                        <select id="rareza-especie" required>
+                            <option value="">Seleccionar rareza</option>
+                            <option value="comun">Común</option>
+                            <option value="poco_comun">Poco común</option>
+                            <option value="rara">Rara</option>
+                            <option value="muy_rara">Muy rara</option>
+                        </select>
+                    </div>
 
-	<label for="archivo-imagen">O selecciona una imagen de tu dispositivo:</label>
-	<input type="file" id="archivo-imagen" accept="image/*">
-	<p id="estado-imagen"></p>
-    </div>
+                    <div>
+                        <h3>🎨 Ilustración</h3>
 
-    <div>
-        <label for="descripcion-especie">Descripción:</label>
-        <textarea id="descripcion-especie" required></textarea>
-    </div>
+                        <label for="imagen-ilustracion">URL de ilustración:</label>
+                        <input type="url" id="imagen-ilustracion">
 
-    <div id="habitats-especie"></div>
+                        <label for="archivo-ilustracion">
+                            O selecciona una ilustración de tu dispositivo:
+                        </label>
+                        <input type="file" id="archivo-ilustracion" accept="image/*">
 
-    <button type="submit" id="btn-guardar-especie">Guardar especie</button>
+                        <p id="estado-ilustracion"></p>
+                    </div>
 
-    <button type="button" onclick="cancelarFormularioEspecie()">
-        Cancelar
-    </button>
+                    <div>
+                        <h3>📷 Fotografía real</h3>
 
-</form>
-</div>
+                        <label for="imagen-fotografia">URL de fotografía real:</label>
+                        <input type="url" id="imagen-fotografia">
+
+                        <label for="archivo-fotografia">
+                            O selecciona una fotografía de tu dispositivo:
+                        </label>
+                        <input type="file" id="archivo-fotografia" accept="image/*">
+
+                        <p id="estado-fotografia"></p>
+                    </div>
+
+                    <div>
+                        <label for="descripcion-especie">Descripción:</label>
+                        <textarea id="descripcion-especie" required></textarea>
+                    </div>
+
+                    <div>
+                        <label for="morfologia-especie">🔬 Morfología (Físicamente):</label>
+                        <textarea id="morfologia-especie"
+                            placeholder="Describe las características físicas de la especie..."></textarea>
+                    </div>
+
+                    <div>
+                        <label for="dato-curioso-especie">💡 Dato Curioso y Divertido:</label>
+                        <textarea id="dato-curioso-especie"
+                            placeholder="Comparte un dato interesante sobre esta especie..."></textarea>
+                    </div>
+
+                    <div>
+                        <label for="conservacion-especie">🛡️ Conservación:</label>
+                        <textarea id="conservacion-especie"
+                            placeholder="Describe su estado de conservación..."></textarea>
+                    </div>
+
+                    <div id="habitats-especie"></div>
+
+                    <button type="submit" id="btn-guardar-especie">Guardar especie</button>
+
+                    <button type="button" onclick="cancelarFormularioEspecie()">
+                        Cancelar
+                    </button>
+
+                </form>
+            </div>
         </section>
 
         <section class="panel">
-           <h2>Gestión de hábitats</h2>
+            <h2>Gestión de hábitats</h2>
 
-           <div class="acciones">
-               <button type="button" onclick="mostrarFormularioHabitat()">
-                     Registrar hábitat
-               </button>
+            <div class="acciones">
+                <button type="button" onclick="mostrarFormularioHabitat()">
+                    Registrar hábitat
+                </button>
 
-               <button type="button" onclick="consultarHabitats()">
-                     Consultar hábitats
-               </button>
-           </div>
+                <button type="button" onclick="consultarHabitats()">
+                    Consultar hábitats
+                </button>
+            </div>
 
-           <form id="formularioHabitat" style="display:none;"
-                  onsubmit="registrarHabitat(event)">
+            <form id="formularioHabitat" style="display:none;" onsubmit="registrarHabitat(event)">
 
                 <h3 id="tituloFormularioHabitat">Registrar hábitat</h3>
 
@@ -389,924 +435,998 @@
                 <label for="imagenHabitat">URL de imagen de fondo:</label>
                 <input type="url" id="imagenHabitat">
 
-           <div class="acciones">
-                <button type="submit">Guardar hábitat</button>
-                <button type="button" onclick="cancelarFormularioHabitat()">
-                       Cancelar
-                </button>
-           </div>
-           </form>
+                <div class="acciones">
+                    <button type="submit">Guardar hábitat</button>
+                    <button type="button" onclick="cancelarFormularioHabitat()">
+                        Cancelar
+                    </button>
+                </div>
+            </form>
 
-           <div id="listaHabitats"></div>
+            <div id="listaHabitats"></div>
         </section>
 
-       
-<section class="panel" id="panel-administradores">
-    <h2>Administradores</h2>
 
-    <div class="acciones">
-        <button type="button" onclick="mostrarFormularioAdmin()">
-            Nuevo administrador
-        </button>
+        <section class="panel" id="panel-administradores">
+            <h2>Administradores</h2>
 
-        <button type="button" onclick="consultarAdministradores()">
-            Consultar administradores
-        </button>
-    </div>
+            <div class="acciones">
+                <button type="button" onclick="mostrarFormularioAdmin()">
+                    Nuevo administrador
+                </button>
 
-    <!-- Formulario para crear administradores -->
-    <form id="formulario-admin"
-          class="admin-formulario"
-          style="display: none;"
-          onsubmit="crearAdministrador(event)">
+                <button type="button" onclick="consultarAdministradores()">
+                    Consultar administradores
+                </button>
+            </div>
 
-        <h3>Registrar administrador</h3>
+            <!-- Formulario para crear administradores -->
+            <form id="formulario-admin" class="admin-formulario" style="display: none;"
+                onsubmit="crearAdministrador(event)">
 
-        <label for="nombre-admin">Nombre de usuario:</label>
-        <input type="text" id="nombre-admin" required minlength="3">
+                <h3>Registrar administrador</h3>
 
-        <label for="password-admin">Contraseña:</label>
-        <input type="password" id="password-admin"
-               required minlength="8">
+                <label for="nombre-admin">Nombre de usuario:</label>
+                <input type="text" id="nombre-admin" required minlength="3">
 
-        <div class="acciones">
-            <button type="submit">Crear cuenta</button>
-            <button type="button" onclick="cancelarFormularioAdmin()">
-                Cancelar
-            </button>
-        </div>
-    </form>
+                <label for="password-admin">Contraseña:</label>
+                <input type="password" id="password-admin" required minlength="8">
 
-    <!-- Lista de administradores -->
-    <div id="lista-administradores" style="display: none;">
-        <h3>Administradores registrados</h3>
-        <div id="contenedor-administradores"></div>
-    </div>
+                <div class="acciones">
+                    <button type="submit">Crear cuenta</button>
+                    <button type="button" onclick="cancelarFormularioAdmin()">
+                        Cancelar
+                    </button>
+                </div>
+            </form>
 
-    <!-- Formulario para cambiar contraseña -->
-    <form id="formulario-password-admin"
-          class="admin-formulario"
-          style="display: none;"
-          onsubmit="cambiarPasswordAdmin(event)">
+            <!-- Lista de administradores -->
+            <div id="lista-administradores" style="display: none;">
+                <h3>Administradores registrados</h3>
+                <div id="contenedor-administradores"></div>
+            </div>
 
-        <h3>Modificar contraseña</h3>
+            <!-- Formulario para cambiar contraseña -->
+            <form id="formulario-password-admin" class="admin-formulario" style="display: none;"
+                onsubmit="cambiarPasswordAdmin(event)">
 
-        <input type="hidden" id="id-admin-password">
+                <h3>Modificar contraseña</h3>
 
-        <label for="nueva-password-admin">Nueva contraseña:</label>
-        <input type="password" id="nueva-password-admin"
-               required minlength="8">
+                <input type="hidden" id="id-admin-password">
 
-        <label for="confirmar-password-admin">
-            Confirmar contraseña:
-        </label>
-        <input type="password" id="confirmar-password-admin"
-               required minlength="8">
+                <label for="nueva-password-admin">Nueva contraseña:</label>
+                <input type="password" id="nueva-password-admin" required minlength="8">
 
-        <div class="acciones">
-            <button type="submit">Guardar contraseña</button>
-            <button type="button" onclick="cancelarPasswordAdmin()">
-                Cancelar
-            </button>
-        </div>
-    </form>
-</section>
+                <label for="confirmar-password-admin">
+                    Confirmar contraseña:
+                </label>
+                <input type="password" id="confirmar-password-admin" required minlength="8">
+
+                <div class="acciones">
+                    <button type="submit">Guardar contraseña</button>
+                    <button type="button" onclick="cancelarPasswordAdmin()">
+                        Cancelar
+                    </button>
+                </div>
+            </form>
+        </section>
 
 
     </main>
 
-<script>
-   const API_URL = 'https://econaku.onrender.com';
-   let idEspecieEditando = null;
-    document.getElementById('archivo-imagen').addEventListener('change', async function () {
-    const archivo = this.files[0];
+    <script>
+        const API_URL = 'https://econaku.onrender.com';
+        //const API_URL = 'http://localhost:3000';
+        let idEspecieEditando = null;
+        function configurarCargaImagen(inputId, urlId, estadoId) {
+            document.getElementById(inputId).addEventListener('change', async function () {
+                const archivo = this.files[0];
+                if (!archivo) return;
+                const estado = document.getElementById(estadoId);
+                const campoUrl = document.getElementById(urlId);
+                const datos = new FormData();
 
-    if (!archivo) return;
+                datos.append('imagen', archivo);
+                estado.textContent = 'Subiendo imagen...';
 
-    const estado = document.getElementById('estado-imagen');
-    const datos = new FormData();
+                try {
+                    const respuesta = await fetch(
+                        `${API_URL}/api/admin/subir-imagen`,
+                        {
+                            method: 'POST',
+                            credentials: 'include',
+                            body: datos
+                        }
+                    );
 
-    datos.append('imagen', archivo);
-    estado.textContent = 'Subiendo imagen...';
+                    const resultado = await respuesta.json();
 
-    try {
-        const respuesta = await fetch(`${API_URL}/api/admin/subir-imagen`, {
-            method: 'POST',
-            credentials: 'include',
-            body: datos
-        });
+                    if (!respuesta.ok) {
+                        throw new Error(
+                            resultado.error || 'No se pudo subir la imagen'
+                        );
+                    }
 
-        const resultado = await respuesta.json();
+                    campoUrl.value = resultado.secure_url;
+                    estado.textContent = 'Imagen subida correctamente.';
 
-        if (!respuesta.ok) {
-            throw new Error(resultado.error || 'No se pudo subir la imagen');
-        }
-
-        document.getElementById('imagen-especie').value = resultado.secure_url;
-        estado.textContent = 'Imagen subida correctamente.';
-
-    } catch (error) {
-        console.error(error);
-        estado.textContent = 'Error al subir la imagen: ' + error.message;
-    }
-});
-
-    
-function mostrarFormularioEspecie() {
-    const formulario = document.getElementById('formulario-especie');
-    const contenedor = document.getElementById('contenido-especies');
-
-    const estabaVisible = formulario.style.display === 'block';
-
-    // Ocultar la lista de especies
-    contenedor.style.display = 'none';
-
-    if (estabaVisible) {
-        cancelarFormularioEspecie();
-        return;
-    }
-
-    idEspecieEditando = null;
-
-    document.getElementById('form-especie').reset();
-    document.getElementById('archivo-imagen').value = '';
-    document.getElementById('estado-imagen').textContent = '';
-
-    document.getElementById('titulo-formulario').textContent =
-        'Registrar nueva especie';
-
-    document.getElementById('btn-guardar-especie').textContent =
-        'Guardar especie';
-
-    formulario.style.display = 'block';
-
-    cargarHabitatsEspecie();
-
-    formulario.scrollIntoView({ behavior: 'smooth' });
-}
-
-function cancelarFormularioEspecie() {
-        idEspecieEditando = null;
-
-        document.getElementById('formulario-especie').style.display = 'none';
-        document.getElementById('form-especie').reset();
-        document.getElementById('estado-imagen').textContent = '';
-
-        document.getElementById('titulo-formulario').textContent =
-          'Registrar nueva especie';
-
-        document.getElementById('btn-guardar-especie').textContent =
-          'Guardar especie';
-}
-
-function obtenerDatosEspecie() {
-    const habitatIds = Array.from(
-        document.querySelectorAll('input[name="habitats"]:checked')
-    ).map(input => Number(input.value));
-
-    return {
-        codigo: document.getElementById('codigo-especie').value.trim(),
-        nombre: document.getElementById('nombre-especie').value.trim(),
-        nombre_cientifico: document.getElementById('cientifico-especie').value.trim(),
-        categoria: document.getElementById('categoria-especie').value,
-        rareza: document.getElementById('rareza-especie').value,
-        descripcion: document.getElementById('descripcion-especie').value.trim(),
-        imagen_url: document.getElementById('imagen-especie').value.trim(),
-        habitatIds: habitatIds
-    };
-}
-
-async function registrarEspecie(event) {
-    event.preventDefault();
-    if (document.getElementById('estado-imagen').textContent === 'Subiendo imagen...') {
-        alert('Espera a que termine de subir la imagen.');
-        return;
-    }
-
-    const datosEspecie = obtenerDatosEspecie();
-
-    try {
-        const respuesta = await fetch(
-           idEspecieEditando
-           ? `${API_URL}/api/especies/${idEspecieEditando}`
-           : `${API_URL}/api/especies`,
-           {
-           method: idEspecieEditando ? 'PUT' : 'POST',
-               headers: {
-                'Content-Type': 'application/json'
-               },
-               credentials: 'include',
-               body: JSON.stringify(datosEspecie)
-          });
-
-        const resultado = await respuesta.json();
-
-        if (!respuesta.ok) {
-            alert(resultado.error || 'No se pudo registrar la especie.');
-            return;
-        }
-
-        alert(resultado.mensaje);
-        cancelarFormularioEspecie();
-        await consultarEspecies(true);
-
-    } catch (error) {
-        console.error('Error al registrar especie:', error);
-        alert('No fue posible comunicarse con el servidor.');
-    }
-}
-
-async function consultarEspecies(forzarCarga = false) {
-    const contenedor = document.getElementById('contenido-especies');
-    const formulario = document.getElementById('formulario-especie');
-
-    // Si la lista ya está visible, ocultarla al pulsar el botón
-    if (contenedor.style.display === 'block' && !forzarCarga) {
-        contenedor.style.display = 'none';
-        return;
-    }
-
-    // Ocultar el formulario
-    formulario.style.display = 'none';
-
-    contenedor.style.display = 'block';
-    contenedor.innerHTML = '<p>Consultando especies...</p>';
-
-    try {
-        const respuesta = await fetch(`${API_URL}/api/especies`, {
-            method: 'GET',
-            credentials: 'include'
-        });
-
-        if (!respuesta.ok) {
-            throw new Error('No se pudieron consultar las especies.');
-        }
-
-        const especies = await respuesta.json();
-        console.log('Especies recibidas:', especies);
-        contenedor.innerHTML = '';
-
-        if (especies.length === 0) {
-            contenedor.textContent = 'Todavía no hay especies registradas.';
-            return;
-        }
-
-        const titulo = document.createElement('h3');
-        titulo.textContent = 'Especies registradas';
-        contenedor.appendChild(titulo);
-
-        especies.forEach(especie => {
-            const tarjeta = document.createElement('div');
-            tarjeta.className = 'panel';
-
-            const nombre = document.createElement('h3');
-            nombre.textContent = especie.nombre;
-            const imagen = document.createElement('img');
-            imagen.src = especie.imagen_url;
-            imagen.onerror = () => {
-                 console.log('Imagen no cargada:', especie.nombre, especie.imagen_url);
-            };
-
-            imagen.onload = () => {
-                console.log('Imagen cargada:', especie.nombre);
-            };
-            imagen.alt = especie.nombre;
-            imagen.style.width = '180px';
-            imagen.style.height = '140px';
-            imagen.style.objectFit = 'cover';
-            imagen.style.borderRadius = '10px';
-
-            const codigo = document.createElement('p');
-            codigo.textContent = `Código: ${especie.codigo}`;
-
-            const categoria = document.createElement('p');
-            categoria.textContent = `Categoría: ${especie.categoria}`;
-
-            const rareza = document.createElement('p');
-            rareza.textContent = `Rareza: ${especie.rareza}`;
-
-            const habitats = document.createElement('p');
-            habitats.textContent = 'Hábitats: ' +
-                (especie.habitats || [])
-                    .map(h => h.nombre)
-                    .join(', ');
-
-            tarjeta.append(
-    		imagen,
-    		nombre,
-    		codigo,
-    		categoria,
-    		rareza,
-    		habitats
-	    );
-            
-            const btnModificar = document.createElement('button');
-            btnModificar.textContent = 'Modificar';
-
-            btnModificar.addEventListener('click', () => {
-                 modificarEspecie(especie);
+                } catch (error) {
+                    console.error('Error al subir imagen:', error);
+                    estado.textContent = 'Error al subir la imagen: ' + error.message;
+                }
             });
-            
-            const btnEliminar = document.createElement('button');
-            btnEliminar.textContent = 'Eliminar';
+        }
 
-            btnEliminar.addEventListener('click', () => {
-                eliminarEspecie(especie);
-            });
-
-            tarjeta.appendChild(btnModificar);
-            tarjeta.appendChild(btnEliminar);
-            contenedor.appendChild(tarjeta);
-            btnModificar.style.marginRight = '10px';
-            btnEliminar.style.marginLeft = '10px';
-            console.log('Botón Modificar creado para:', especie.nombre);
-        });
-
-    } catch (error) {
-        console.error('Error al consultar especies:', error);
-        contenedor.textContent = 'No fue posible cargar las especies.';
-    }
-}
-
-document.getElementById('form-especie').addEventListener(
-    'submit',
-    registrarEspecie
-);
-
-async function eliminarEspecie(especie) {
-    const confirmar = confirm(
-        `¿Estás seguro de eliminar "${especie.nombre}"?\n\n` +
-        'También se eliminarán sus descubrimientos de todos los usuarios.'
-    );
-
-    if (!confirmar) {
-        return;
-    }
-
-    try {
-        const respuesta = await fetch(
-            `${API_URL}/api/especies/${especie.id_especie}`,
-            {
-                method: 'DELETE',
-                credentials: 'include'
-            }
+        configurarCargaImagen(
+            'archivo-ilustracion',
+            'imagen-ilustracion',
+            'estado-ilustracion'
         );
 
-        const datos = await respuesta.json();
-
-        if (!respuesta.ok) {
-            throw new Error(datos.error || datos.mensaje || 'No se pudo eliminar la especie.');
-        }
-
-        alert(datos.mensaje);
-        await consultarEspecies(true);
-
-    } catch (error) {
-        console.error('Error al eliminar especie:', error);
-        alert(error.message);
-    }
-}
-
-async function cargarHabitatsEspecie(habitatsSeleccionados = []) {
-    const contenedor = document.getElementById('habitats-especie');
-
-    contenedor.innerHTML = '<p>Cargando hábitats...</p>';
-
-    try {
-        const respuesta = await fetch(`${API_URL}/api/habitats`);
-
-        if (!respuesta.ok) {
-            throw new Error('No se pudieron cargar los hábitats.');
-        }
-
-        const habitats = await respuesta.json();
-
-        contenedor.innerHTML = '<h3>Hábitats de la especie</h3>';
-
-        habitats.forEach(habitat => {
-              const etiqueta = document.createElement('label');
-
-              const checkbox = document.createElement('input');
-              checkbox.type = 'checkbox';
-              checkbox.name = 'habitats';
-              checkbox.value = habitat.id_habitat;
-
-              checkbox.checked = habitatsSeleccionados.includes(
-                   Number(habitat.id_habitat)
-              );
-
-              etiqueta.append(checkbox, habitat.nombre);
-              contenedor.appendChild(etiqueta);
-        });
-
-    } catch (error) {
-        contenedor.innerHTML = '<p>No fue posible cargar los hábitats.</p>';
-        console.error(error);
-    }
-}
-
-async function modificarEspecie(especie) {
-    idEspecieEditando = especie.id_especie;
-    document.getElementById('archivo-imagen').value = '';
-    document.getElementById('estado-imagen').textContent = '';
-
-    document.getElementById('contenido-especies').innerHTML = '';
-    document.getElementById('contenido-especies').style.display = 'none';
-
-    document.getElementById('titulo-formulario').textContent =
-        'Modificar especie';
-
-    document.getElementById('btn-guardar-especie').textContent =
-        'Guardar cambios';
-
-    document.getElementById('formulario-especie').style.display = 'block';
-
-    document.getElementById('codigo-especie').value = especie.codigo;
-    document.getElementById('nombre-especie').value = especie.nombre;
-    document.getElementById('cientifico-especie').value =
-        especie.nombre_cientifico || '';
-
-    document.getElementById('categoria-especie').value = especie.categoria;
-    document.getElementById('rareza-especie').value = especie.rareza;
-
-    document.getElementById('imagen-especie').value =
-        especie.imagen_url || '';
-
-    document.getElementById('descripcion-especie').value =
-        especie.descripcion || '';
-
-    const habitatsSeleccionados = (especie.habitats || [])
-        .map(habitat => Number(habitat.id_habitat));
-
-    await cargarHabitatsEspecie(habitatsSeleccionados);
-}
-
-let idHabitatEditando = null;
-
-function mostrarFormularioHabitat() {
-    const formulario = document.getElementById('formularioHabitat');
-    const lista = document.getElementById('listaHabitats');
-
-    const estabaVisible = formulario.style.display === 'block';
-
-    lista.style.display = 'none';
-
-    if (estabaVisible) {
-        cancelarFormularioHabitat();
-        return;
-    }
-
-    idHabitatEditando = null;
-    formulario.reset();
-
-    document.getElementById('tituloFormularioHabitat').textContent =
-        'Registrar hábitat';
-
-    formulario.style.display = 'block';
-
-    formulario.scrollIntoView({ behavior: 'smooth' });
-}
-
-function cancelarFormularioHabitat() {
-    idHabitatEditando = null;
-
-    document.getElementById('formularioHabitat').reset();
-    document.getElementById('formularioHabitat').style.display = 'none';
-}
-
-function validarImagen(url) {
-    return new Promise((resolve) => {
-        if (!url) {
-            resolve(true);
-            return;
-        }
-
-        const imagen = new Image();
-
-        imagen.onload = () => resolve(true);
-        imagen.onerror = () => resolve(false);
-
-        imagen.src = url;
-    });
-}
-
-async function registrarHabitat(event) {
-    event.preventDefault();
-
-    const habitat = {
-        codigo: document.getElementById('codigoHabitat').value.trim(),
-        nombre: document.getElementById('nombreHabitat').value.trim(),
-        descripcion: document.getElementById('descripcionHabitat').value.trim(),
-        imagen_fondo: document.getElementById('imagenHabitat').value.trim()
-    };
-
-    const imagenValida = await validarImagen(habitat.imagen_fondo);
-
-     if (!imagenValida) {
-          alert('La imagen no es admitida o no se pudo cargar. Busca otra imagen e intenta nuevamente.');
-          return;
-     }
-
-    const url = idHabitatEditando
-        ? `${API_URL}/api/habitats/${idHabitatEditando}`
-        : `${API_URL}/api/habitats`;
-
-    const metodo = idHabitatEditando ? 'PUT' : 'POST';
-
-    try {
-        const respuesta = await fetch(url, {
-            method: metodo,
-            credentials: 'include',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify(habitat)
-        });
-
-        const datos = await respuesta.json();
-
-        if (!respuesta.ok) {
-            throw new Error(datos.mensaje || datos.error || 'No se pudo guardar el hábitat.');
-        }
-
-        alert(datos.mensaje || 'Hábitat guardado correctamente.');
-        cancelarFormularioHabitat();
-        await consultarHabitats(true);
-
-    } catch (error) {
-        console.error('Error al guardar hábitat:', error);
-        alert(error.message);
-    }
-}
-
-async function consultarHabitats(forzarCarga = false) {
-    const contenedor = document.getElementById('listaHabitats');
-    const formulario = document.getElementById('formularioHabitat');
-
-    if (contenedor.style.display === 'block' && !forzarCarga) {
-        contenedor.style.display = 'none';
-        return;
-    }
-
-    formulario.style.display = 'none';
-    cancelarFormularioHabitat();
-
-    contenedor.style.display = 'block';
-    contenedor.innerHTML = '<p>Cargando hábitats...</p>';
-
-    // Desde aquí conserva el resto de tu función actual:
-    // fetch, respuesta, creación de tarjetas y manejo de errores.
-
-    try {
-        const respuesta = await fetch(`${API_URL}/api/habitats`);
-        if (!respuesta.ok) {
-            throw new Error('No se pudieron consultar los hábitats.');
-        }
-
-        const habitats = await respuesta.json();
-        console.log('Hábitats recibidos:', habitats);
-
-        contenedor.innerHTML = '';
-
-        if (habitats.length === 0) {
-            contenedor.innerHTML = '<p>No hay hábitats registrados.</p>';
-            return;
-        }
-
-        habitats.forEach(habitat => {
-            const tarjeta = document.createElement('div');
-            tarjeta.className = 'tarjeta-habitat';
-
-            const titulo = document.createElement('h3');
-            titulo.textContent = habitat.nombre;
-
-            const codigo = document.createElement('p');
-            codigo.textContent = `Código: ${habitat.codigo}`;
-
-            const descripcion = document.createElement('p');
-            descripcion.textContent = habitat.descripcion || 'Sin descripción';
-
-            tarjeta.append(titulo, codigo, descripcion);
-
-            if (habitat.imagen_fondo) {
-                const imagen = document.createElement('img');
-                imagen.src = habitat.imagen_fondo;
-                imagen.alt = `Imagen de ${habitat.nombre}`;
-                imagen.style.maxWidth = '180px';
-                tarjeta.appendChild(imagen);
-            }
-
-            const modificar = document.createElement('button');
-            modificar.type = 'button';
-            modificar.textContent = 'Modificar';
-            modificar.addEventListener('click', () => modificarHabitat(habitat));
-
-            const eliminar = document.createElement('button');
-            eliminar.type = 'button';
-            eliminar.textContent = 'Eliminar';
-            eliminar.addEventListener('click', () => eliminarHabitat(habitat));
-
-            modificar.style.marginRight = '10px';
-	    eliminar.style.marginLeft = '10px';
-            modificar.style.marginTop = '12px';
-	    eliminar.style.marginTop = '12px';
-	    tarjeta.append(modificar, eliminar);
-            contenedor.appendChild(tarjeta);
-        });
-
-    } catch (error) {
-        console.error('Error al consultar hábitats:', error);
-        contenedor.innerHTML = '<p>Error al cargar los hábitats.</p>';
-    }
-}
-
-function modificarHabitat(habitat) {
-    idHabitatEditando = habitat.id_habitat;
-    document.getElementById('listaHabitats').style.display = 'none';
-
-    document.getElementById('codigoHabitat').value = habitat.codigo;
-    document.getElementById('nombreHabitat').value = habitat.nombre;
-    document.getElementById('descripcionHabitat').value =
-        habitat.descripcion || '';
-    document.getElementById('imagenHabitat').value =
-        habitat.imagen_fondo || '';
-
-    document.getElementById('tituloFormularioHabitat').textContent =
-        'Modificar hábitat';
-
-    document.getElementById('formularioHabitat').style.display = 'block';
-
-    document.getElementById('formularioHabitat').scrollIntoView({
-        behavior: 'smooth'
-    });
-}
-
-async function eliminarHabitat(habitat) {
-    const confirmar = confirm(
-        `¿Estás seguro de eliminar el hábitat "${habitat.nombre}"?`
-    );
-
-    if (!confirmar) return;
-
-    try {
-        const respuesta = await fetch(
-            `${API_URL}/api/habitats/${habitat.id_habitat}`,
-            {
-                method: 'DELETE',
-                credentials: 'include'
-            }
+        configurarCargaImagen(
+            'archivo-fotografia',
+            'imagen-fotografia',
+            'estado-fotografia'
         );
 
-        const datos = await respuesta.json();
+        function mostrarFormularioEspecie() {
+            const formulario = document.getElementById('formulario-especie');
+            const contenedor = document.getElementById('contenido-especies');
+            const estabaVisible = formulario.style.display === 'block';
 
-        if (!respuesta.ok) {
-            throw new Error(datos.mensaje || datos.error ||
-                'No se pudo eliminar el hábitat.');
-        }
+            // Ocultar la lista de especies
+            contenedor.style.display = 'none';
 
-        alert(datos.mensaje || 'Hábitat eliminado correctamente.');
-        await consultarHabitats(true);
-    } catch (error) {
-        console.error('Error al eliminar hábitat:', error);
-        alert(error.message);
-    }
-}
-
-function mostrarFormularioAdmin() {
-    const formulario = document.getElementById('formulario-admin');
-
-    if (formulario.style.display === 'block') {
-        cancelarFormularioAdmin();
-        return;
-    }
-
-    // Ocultar los otros apartados
-    document.getElementById('lista-administradores').style.display = 'none';
-    document.getElementById('formulario-password-admin').style.display = 'none';
-
-    formulario.reset();
-    formulario.style.display = 'block';
-    formulario.scrollIntoView({ behavior: 'smooth' });
-}
-function cancelarFormularioAdmin() {
-    document.getElementById('formulario-admin').reset();
-    document.getElementById('formulario-admin').style.display = 'none';
-}
-
-async function crearAdministrador(event) {
-    event.preventDefault();
-
-    const administrador = {
-        nombre_usuario: document.getElementById('nombre-admin').value.trim(),
-        password: document.getElementById('password-admin').value
-    };
-
-    try {
-        const respuesta = await fetch(`${API_URL}/api/admin/usuarios`, {
-            method: 'POST',
-            credentials: 'include',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify(administrador)
-        });
-
-        const resultado = await respuesta.json();
-
-        if (!respuesta.ok) {
-            throw new Error(
-                resultado.mensaje || resultado.error ||
-                'No se pudo crear el administrador.'
-            );
-        }
-
-        alert(resultado.mensaje || 'Administrador creado correctamente.');
-
-        cancelarFormularioAdmin();
-
-    } catch (error) {
-        console.error('Error al crear administrador:', error);
-        alert(error.message);
-    }
-}
-
-async function consultarAdministradores() {
-    const contenedor = document.getElementById('lista-administradores');
-    const lista = document.getElementById('contenedor-administradores');
-
-    if (contenedor.style.display === 'block') {
-        contenedor.style.display = 'none';
-        return;
-    }
-
-    document.getElementById('formulario-admin').style.display = 'none';
-    document.getElementById('formulario-password-admin').style.display = 'none';
-
-    contenedor.style.display = 'block';
-    lista.textContent = 'Consultando administradores...';
-
-    try {
-        const respuesta = await fetch(`${API_URL}/api/admin/usuarios`, {
-            method: 'GET',
-            credentials: 'include'
-        });
-
-        const administradores = await respuesta.json();
-
-        if (!respuesta.ok) {
-            throw new Error(
-                administradores.mensaje ||
-                administradores.error ||
-                'No se pudieron consultar los administradores.'
-            );
-        }
-
-        lista.innerHTML = '';
-
-        if (!Array.isArray(administradores) || administradores.length === 0) {
-            lista.textContent = 'No hay administradores registrados.';
-            return;
-        }
-
-        administradores.forEach(admin => {
-            const tarjeta = document.createElement('div');
-            tarjeta.className = 'tarjeta-admin';
-
-            const nombre = document.createElement('h4');
-            nombre.textContent = admin.nombre_usuario;
-
-            const identificador = document.createElement('p');
-            identificador.textContent = `ID: ${admin.id_usuario}`;
-
-            const rol = document.createElement('p');
-            rol.textContent = `Rol: ${admin.rol}`;
-
-            const acciones = document.createElement('div');
-            acciones.className = 'admin-acciones';
-
-            const btnPassword = document.createElement('button');
-            btnPassword.type = 'button';
-            btnPassword.textContent = 'Cambiar contraseña';
-            btnPassword.addEventListener('click', () => {
-                mostrarFormularioPassword(admin);
-            });
-            acciones.append(btnPassword);
-            tarjeta.append(nombre, identificador, rol, acciones);
-            lista.appendChild(tarjeta);
-        });
-
-    } catch (error) {
-        console.error('Error al consultar administradores:', error);
-        lista.textContent = error.message;
-    }
-}
-
-function mostrarFormularioPassword(admin) {
-    document.getElementById('formulario-admin').style.display = 'none';
-    document.getElementById('lista-administradores').style.display = 'none';
-
-    const formulario = document.getElementById('formulario-password-admin');
-
-    formulario.reset();
-
-    document.getElementById('id-admin-password').value = admin.id_usuario;
-
-    formulario.style.display = 'block';
-    formulario.scrollIntoView({ behavior: 'smooth' });
-}
-
-function cancelarPasswordAdmin() {
-    document.getElementById('formulario-password-admin').reset();
-    document.getElementById('formulario-password-admin').style.display = 'none';
-}
-
-async function cambiarPasswordAdmin(event) {
-    event.preventDefault();
-
-    const id = document.getElementById('id-admin-password').value;
-    const password = document.getElementById('nueva-password-admin').value;
-    const confirmar = document.getElementById('confirmar-password-admin').value;
-
-    if (password.length < 8) {
-        alert('La contraseña debe tener al menos 8 caracteres.');
-        return;
-    }
-
-    if (password !== confirmar) {
-        alert('Las contraseñas no coinciden.');
-        return;
-    }
-
-    try {
-        const respuesta = await fetch(
-            `${API_URL}/api/admin/usuarios/${id}/password`,
-            {
-                method: 'PUT',
-                credentials: 'include',
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify({ password })
-            }
-        );
-
-        const resultado = await respuesta.json();
-
-        if (!respuesta.ok) {
-            throw new Error(
-                resultado.mensaje ||
-                resultado.error ||
-                'No se pudo cambiar la contraseña.'
-            );
-        }
-
-        alert(resultado.mensaje || 'Contraseña actualizada correctamente.');
-
-        cancelarPasswordAdmin();
-
-    } catch (error) {
-        console.error('Error al cambiar contraseña:', error);
-        alert(error.message);
-    }
-}
-
-async function verificarAdministrador() {
-        const panel = document.querySelector('main');
-        panel.style.display = 'none';
-
-        try {
-            const respuesta = await fetch(`${API_URL}/api/sesion`, {
-                method: 'GET',
-                credentials: 'include'
-            });
-
-            if (!respuesta.ok) {
-                alert('Debes iniciar sesión para acceder al panel.');
-                window.location.replace('Econaku.html');
+            if (estabaVisible) {
+                cancelarFormularioEspecie();
                 return;
             }
 
-            const datos = await respuesta.json();
+            idEspecieEditando = null;
+            document.getElementById('form-especie').reset();
+            document.getElementById('tipo-coleccion').value = 'normal';
+            document.getElementById('archivo-ilustracion').value = '';
+            document.getElementById('archivo-fotografia').value = '';
+            document.getElementById('estado-ilustracion').textContent = '';
+            document.getElementById('estado-fotografia').textContent = '';
+            document.getElementById('titulo-formulario').textContent = 'Registrar nueva especie';
+            document.getElementById('btn-guardar-especie').textContent = 'Guardar especie';
+            formulario.style.display = 'block';
+            cargarHabitatsEspecie();
+            formulario.scrollIntoView({behavior: 'smooth'});
+        }
 
-            if (!datos.usuario || datos.usuario.rol !== 'admin') {
-                alert('No tienes permisos de administrador.');
-                window.location.replace('Econaku.html');
+        function cancelarFormularioEspecie() {
+            idEspecieEditando = null;
+
+            document.getElementById('formulario-especie').style.display = 'none';
+            document.getElementById('form-especie').reset();
+
+            document.getElementById('tipo-coleccion').value = 'normal';
+
+            document.getElementById('archivo-ilustracion').value = '';
+            document.getElementById('archivo-fotografia').value = '';
+
+            document.getElementById('estado-ilustracion').textContent = '';
+            document.getElementById('estado-fotografia').textContent = '';
+
+            document.getElementById('titulo-formulario').textContent =
+                'Registrar nueva especie';
+
+            document.getElementById('btn-guardar-especie').textContent =
+                'Guardar especie';
+        }
+
+        function obtenerDatosEspecie() {
+            const habitatIds = Array.from(
+                document.querySelectorAll('input[name="habitats"]:checked')
+            ).map(input => Number(input.value));
+
+            return {
+                codigo: document.getElementById('codigo-especie').value.trim(),
+                nombre: document.getElementById('nombre-especie').value.trim(),
+                nombre_cientifico: document.getElementById('cientifico-especie').value.trim(),
+
+                categoria: document.getElementById('categoria-especie').value,
+                tipo_coleccion: document.getElementById('tipo-coleccion').value,
+                rareza: document.getElementById('rareza-especie').value,
+
+                descripcion: document.getElementById('descripcion-especie').value.trim(),
+                morfologia: document.getElementById('morfologia-especie').value.trim(),
+                dato_curioso: document.getElementById('dato-curioso-especie').value.trim(),
+                conservacion: document.getElementById('conservacion-especie').value.trim(),
+
+                imagen_ilustracion: document.getElementById('imagen-ilustracion').value.trim(),
+                imagen_fotografia: document.getElementById('imagen-fotografia').value.trim(),
+
+                habitatIds: habitatIds
+            };
+        }
+
+        async function registrarEspecie(event) {
+            event.preventDefault();
+            const imagenSubiendo =
+                document.getElementById('estado-ilustracion').textContent === 'Subiendo imagen...' ||
+                document.getElementById('estado-fotografia').textContent === 'Subiendo imagen...';
+
+            if (imagenSubiendo) {
+                alert('Espera a que terminen de subir las imágenes.');
                 return;
             }
 
-            document.querySelector('.panel h2').textContent =
-                `Bienvenido, ${datos.usuario.nombre_usuario}`;
+            const errorImagen =
+                document.getElementById('estado-ilustracion').textContent.startsWith('Error al subir') ||
+                document.getElementById('estado-fotografia').textContent.startsWith('Error al subir');
 
-            panel.style.display = 'block';
+            if (errorImagen) {
+                alert('Hay una imagen que no se pudo subir. Intenta subirla nuevamente.');
+                return;
+            }
 
-        } catch (error) {
-            alert('No se pudo verificar tu sesión.');
-            window.location.replace('Econaku.html');
+            const datosEspecie = obtenerDatosEspecie();
+
+            try {
+                const respuesta = await fetch(
+                    idEspecieEditando
+                        ? `${API_URL}/api/especies/${idEspecieEditando}`
+                        : `${API_URL}/api/especies`,
+                    {
+                        method: idEspecieEditando ? 'PUT' : 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        credentials: 'include',
+                        body: JSON.stringify(datosEspecie)
+                    });
+
+                const resultado = await respuesta.json();
+
+                if (!respuesta.ok) {
+                    alert(resultado.error || 'No se pudo registrar la especie.');
+                    return;
+                }
+
+                alert(resultado.mensaje);
+                cancelarFormularioEspecie();
+                await consultarEspecies(true);
+
+            } catch (error) {
+                console.error('Error al registrar especie:', error);
+                alert('No fue posible comunicarse con el servidor.');
+            }
         }
-    }
 
-    verificarAdministrador();
-</script>
+        async function consultarEspecies(forzarCarga = false) {
+            const contenedor = document.getElementById('contenido-especies');
+            const formulario = document.getElementById('formulario-especie');
+
+            // Si la lista ya está visible, ocultarla al pulsar el botón
+            if (contenedor.style.display === 'block' && !forzarCarga) {
+                contenedor.style.display = 'none';
+                return;
+            }
+
+            // Ocultar el formulario
+            formulario.style.display = 'none';
+
+            contenedor.style.display = 'block';
+            contenedor.innerHTML = '<p>Consultando especies...</p>';
+
+            try {
+                const respuesta = await fetch(`${API_URL}/api/especies`, {
+                    method: 'GET',
+                    credentials: 'include'
+                });
+
+                if (!respuesta.ok) {
+                    throw new Error('No se pudieron consultar las especies.');
+                }
+
+                const especies = await respuesta.json();
+                console.log('Especies recibidas:', especies);
+                contenedor.innerHTML = '';
+
+                if (especies.length === 0) {
+                    contenedor.textContent = 'Todavía no hay especies registradas.';
+                    return;
+                }
+
+                const titulo = document.createElement('h3');
+                titulo.textContent = 'Especies registradas';
+                contenedor.appendChild(titulo);
+
+                especies.forEach(especie => {
+                    const tarjeta = document.createElement('div');
+                    tarjeta.className = 'panel';
+
+                    const nombre = document.createElement('h3');
+                    nombre.textContent = especie.nombre;
+                    const imagenIlustracion = document.createElement('img');
+                    imagenIlustracion.src = especie.imagen_ilustracion || especie.imagen_url || '';
+                    imagenIlustracion.alt = `Ilustración de ${especie.nombre}`;
+                    imagenIlustracion.style.width = '180px';
+                    imagenIlustracion.style.height = '140px';
+                    imagenIlustracion.style.objectFit = 'cover';
+                    imagenIlustracion.style.borderRadius = '10px';
+
+                    const imagenFotografia = document.createElement('img');
+                    imagenFotografia.src = especie.imagen_fotografia || '';
+                    imagenFotografia.alt = `Fotografía real de ${especie.nombre}`;
+                    imagenFotografia.style.width = '180px';
+                    imagenFotografia.style.height = '140px';
+                    imagenFotografia.style.objectFit = 'cover';
+                    imagenFotografia.style.borderRadius = '10px';
+
+                    const codigo = document.createElement('p');
+                    codigo.textContent = `Código: ${especie.codigo}`;
+
+                    const categoria = document.createElement('p');
+                    categoria.textContent = `Categoría: ${especie.categoria}`;
+
+                    const rareza = document.createElement('p');
+                    rareza.textContent = `Rareza: ${especie.rareza}`;
+
+                    const habitats = document.createElement('p');
+                    habitats.textContent = 'Hábitats: ' +
+                        (especie.habitats || [])
+                            .map(h => h.nombre)
+                            .join(', ');
+
+                    const tipoColeccion = document.createElement('p');
+                    tipoColeccion.textContent =
+                        `Tipo de colección: ${especie.tipo_coleccion || 'normal'}`;
+
+                    const morfologia = document.createElement('p');
+                    morfologia.textContent =
+                        `🔬 Morfología: ${especie.morfologia || 'Sin información'}`;
+
+                    const datoCurioso = document.createElement('p');
+                    datoCurioso.textContent =
+                        `💡 Dato curioso: ${especie.dato_curioso || 'Sin información'}`;
+
+                    const conservacion = document.createElement('p');
+                    conservacion.textContent =
+                        `🛡️ Conservación: ${especie.conservacion || 'Sin información'}`;
+
+                    tarjeta.append(
+                        nombre,
+                        codigo,
+                        categoria,
+                        tipoColeccion,
+                        rareza,
+                        imagenIlustracion,
+                        imagenFotografia,
+                        morfologia,
+                        datoCurioso,
+                        conservacion,
+                        habitats
+                    );
+
+                    const btnModificar = document.createElement('button');
+                    btnModificar.textContent = 'Modificar';
+
+                    btnModificar.addEventListener('click', () => {
+                        modificarEspecie(especie);
+                    });
+
+                    const btnEliminar = document.createElement('button');
+                    btnEliminar.textContent = 'Eliminar';
+
+                    btnEliminar.addEventListener('click', () => {
+                        eliminarEspecie(especie);
+                    });
+
+                    tarjeta.appendChild(btnModificar);
+                    tarjeta.appendChild(btnEliminar);
+                    contenedor.appendChild(tarjeta);
+                    btnModificar.style.marginRight = '10px';
+                    btnEliminar.style.marginLeft = '10px';
+                    console.log('Botón Modificar creado para:', especie.nombre);
+                });
+
+            } catch (error) {
+                console.error('Error al consultar especies:', error);
+                contenedor.textContent = 'No fue posible cargar las especies.';
+            }
+        }
+
+        document.getElementById('form-especie').addEventListener(
+            'submit',
+            registrarEspecie
+        );
+
+        async function eliminarEspecie(especie) {
+            const confirmar = confirm(
+                `¿Estás seguro de eliminar "${especie.nombre}"?\n\n` +
+                'También se eliminarán sus descubrimientos de todos los usuarios.'
+            );
+
+            if (!confirmar) {
+                return;
+            }
+
+            try {
+                const respuesta = await fetch(
+                    `${API_URL}/api/especies/${especie.id_especie}`,
+                    {
+                        method: 'DELETE',
+                        credentials: 'include'
+                    }
+                );
+
+                const datos = await respuesta.json();
+
+                if (!respuesta.ok) {
+                    throw new Error(datos.error || datos.mensaje || 'No se pudo eliminar la especie.');
+                }
+
+                alert(datos.mensaje);
+                await consultarEspecies(true);
+
+            } catch (error) {
+                console.error('Error al eliminar especie:', error);
+                alert(error.message);
+            }
+        }
+
+        async function cargarHabitatsEspecie(habitatsSeleccionados = []) {
+            const contenedor = document.getElementById('habitats-especie');
+
+            contenedor.innerHTML = '<p>Cargando hábitats...</p>';
+
+            try {
+                const respuesta = await fetch(`${API_URL}/api/habitats`);
+
+                if (!respuesta.ok) {
+                    throw new Error('No se pudieron cargar los hábitats.');
+                }
+
+                const habitats = await respuesta.json();
+
+                contenedor.innerHTML = '<h3>Hábitats de la especie</h3>';
+
+                habitats.forEach(habitat => {
+                    const etiqueta = document.createElement('label');
+
+                    const checkbox = document.createElement('input');
+                    checkbox.type = 'checkbox';
+                    checkbox.name = 'habitats';
+                    checkbox.value = habitat.id_habitat;
+
+                    checkbox.checked = habitatsSeleccionados.includes(
+                        Number(habitat.id_habitat)
+                    );
+
+                    etiqueta.append(checkbox, habitat.nombre);
+                    contenedor.appendChild(etiqueta);
+                });
+
+            } catch (error) {
+                contenedor.innerHTML = '<p>No fue posible cargar los hábitats.</p>';
+                console.error(error);
+            }
+        }
+
+        async function modificarEspecie(especie) {
+            idEspecieEditando = especie.id_especie;
+            document.getElementById('archivo-ilustracion').value = '';
+            document.getElementById('archivo-fotografia').value = '';
+
+            document.getElementById('estado-ilustracion').textContent = '';
+            document.getElementById('estado-fotografia').textContent = '';
+
+            document.getElementById('contenido-especies').innerHTML = '';
+            document.getElementById('contenido-especies').style.display = 'none';
+
+            document.getElementById('titulo-formulario').textContent =
+                'Modificar especie';
+
+            document.getElementById('btn-guardar-especie').textContent =
+                'Guardar cambios';
+
+            document.getElementById('formulario-especie').style.display = 'block';
+
+            document.getElementById('codigo-especie').value = especie.codigo;
+            document.getElementById('nombre-especie').value = especie.nombre;
+            document.getElementById('cientifico-especie').value =
+                especie.nombre_cientifico || '';
+
+            document.getElementById('categoria-especie').value = especie.categoria;
+            document.getElementById('tipo-coleccion').value =
+                especie.tipo_coleccion || 'normal';
+
+            document.getElementById('rareza-especie').value = especie.rareza;
+
+            document.getElementById('imagen-ilustracion').value =
+                especie.imagen_ilustracion || especie.imagen_url || '';
+
+            document.getElementById('imagen-fotografia').value =
+                especie.imagen_fotografia || '';
+
+            document.getElementById('descripcion-especie').value =
+                especie.descripcion || '';
+
+            document.getElementById('morfologia-especie').value =
+                especie.morfologia || '';
+
+            document.getElementById('dato-curioso-especie').value =
+                especie.dato_curioso || '';
+
+            document.getElementById('conservacion-especie').value =
+                especie.conservacion || '';
+
+            const habitatsSeleccionados = (especie.habitats || [])
+                .map(habitat => Number(habitat.id_habitat));
+
+            await cargarHabitatsEspecie(habitatsSeleccionados);
+        }
+
+        let idHabitatEditando = null;
+
+        function mostrarFormularioHabitat() {
+            const formulario = document.getElementById('formularioHabitat');
+            const lista = document.getElementById('listaHabitats');
+
+            const estabaVisible = formulario.style.display === 'block';
+
+            lista.style.display = 'none';
+
+            if (estabaVisible) {
+                cancelarFormularioHabitat();
+                return;
+            }
+
+            idHabitatEditando = null;
+            formulario.reset();
+
+            document.getElementById('tituloFormularioHabitat').textContent =
+                'Registrar hábitat';
+
+            formulario.style.display = 'block';
+
+            formulario.scrollIntoView({behavior: 'smooth'});
+        }
+
+        function cancelarFormularioHabitat() {
+            idHabitatEditando = null;
+
+            document.getElementById('formularioHabitat').reset();
+            document.getElementById('formularioHabitat').style.display = 'none';
+        }
+
+        function validarImagen(url) {
+            return new Promise((resolve) => {
+                if (!url) {
+                    resolve(true);
+                    return;
+                }
+
+                const imagen = new Image();
+
+                imagen.onload = () => resolve(true);
+                imagen.onerror = () => resolve(false);
+
+                imagen.src = url;
+            });
+        }
+
+        async function registrarHabitat(event) {
+            event.preventDefault();
+
+            const habitat = {
+                codigo: document.getElementById('codigoHabitat').value.trim(),
+                nombre: document.getElementById('nombreHabitat').value.trim(),
+                descripcion: document.getElementById('descripcionHabitat').value.trim(),
+                imagen_fondo: document.getElementById('imagenHabitat').value.trim()
+            };
+
+            const imagenValida = await validarImagen(habitat.imagen_fondo);
+
+            if (!imagenValida) {
+                alert('La imagen no es admitida o no se pudo cargar. Busca otra imagen e intenta nuevamente.');
+                return;
+            }
+
+            const url = idHabitatEditando
+                ? `${API_URL}/api/habitats/${idHabitatEditando}`
+                : `${API_URL}/api/habitats`;
+
+            const metodo = idHabitatEditando ? 'PUT' : 'POST';
+
+            try {
+                const respuesta = await fetch(url, {
+                    method: metodo,
+                    credentials: 'include',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(habitat)
+                });
+
+                const datos = await respuesta.json();
+
+                if (!respuesta.ok) {
+                    throw new Error(datos.mensaje || datos.error || 'No se pudo guardar el hábitat.');
+                }
+
+                alert(datos.mensaje || 'Hábitat guardado correctamente.');
+                cancelarFormularioHabitat();
+                await consultarHabitats(true);
+
+            } catch (error) {
+                console.error('Error al guardar hábitat:', error);
+                alert(error.message);
+            }
+        }
+
+        async function consultarHabitats(forzarCarga = false) {
+            const contenedor = document.getElementById('listaHabitats');
+            const formulario = document.getElementById('formularioHabitat');
+
+            if (contenedor.style.display === 'block' && !forzarCarga) {
+                contenedor.style.display = 'none';
+                return;
+            }
+
+            formulario.style.display = 'none';
+            cancelarFormularioHabitat();
+
+            contenedor.style.display = 'block';
+            contenedor.innerHTML = '<p>Cargando hábitats...</p>';
+
+            // Desde aquí conserva el resto de tu función actual:
+            // fetch, respuesta, creación de tarjetas y manejo de errores.
+
+            try {
+                const respuesta = await fetch(`${API_URL}/api/habitats`);
+                if (!respuesta.ok) {
+                    throw new Error('No se pudieron consultar los hábitats.');
+                }
+
+                const habitats = await respuesta.json();
+                console.log('Hábitats recibidos:', habitats);
+
+                contenedor.innerHTML = '';
+
+                if (habitats.length === 0) {
+                    contenedor.innerHTML = '<p>No hay hábitats registrados.</p>';
+                    return;
+                }
+
+                habitats.forEach(habitat => {
+                    const tarjeta = document.createElement('div');
+                    tarjeta.className = 'tarjeta-habitat';
+
+                    const titulo = document.createElement('h3');
+                    titulo.textContent = habitat.nombre;
+
+                    const codigo = document.createElement('p');
+                    codigo.textContent = `Código: ${habitat.codigo}`;
+
+                    const descripcion = document.createElement('p');
+                    descripcion.textContent = habitat.descripcion || 'Sin descripción';
+
+                    tarjeta.append(titulo, codigo, descripcion);
+
+                    if (habitat.imagen_fondo) {
+                        const imagen = document.createElement('img');
+                        imagen.src = habitat.imagen_fondo;
+                        imagen.alt = `Imagen de ${habitat.nombre}`;
+                        imagen.style.maxWidth = '180px';
+                        tarjeta.appendChild(imagen);
+                    }
+
+                    const modificar = document.createElement('button');
+                    modificar.type = 'button';
+                    modificar.textContent = 'Modificar';
+                    modificar.addEventListener('click', () => modificarHabitat(habitat));
+
+                    const eliminar = document.createElement('button');
+                    eliminar.type = 'button';
+                    eliminar.textContent = 'Eliminar';
+                    eliminar.addEventListener('click', () => eliminarHabitat(habitat));
+
+                    modificar.style.marginRight = '10px';
+                    eliminar.style.marginLeft = '10px';
+                    modificar.style.marginTop = '12px';
+                    eliminar.style.marginTop = '12px';
+                    tarjeta.append(modificar, eliminar);
+                    contenedor.appendChild(tarjeta);
+                });
+
+            } catch (error) {
+                console.error('Error al consultar hábitats:', error);
+                contenedor.innerHTML = '<p>Error al cargar los hábitats.</p>';
+            }
+        }
+
+        function modificarHabitat(habitat) {
+            idHabitatEditando = habitat.id_habitat;
+            document.getElementById('listaHabitats').style.display = 'none';
+
+            document.getElementById('codigoHabitat').value = habitat.codigo;
+            document.getElementById('nombreHabitat').value = habitat.nombre;
+            document.getElementById('descripcionHabitat').value =
+                habitat.descripcion || '';
+            document.getElementById('imagenHabitat').value =
+                habitat.imagen_fondo || '';
+
+            document.getElementById('tituloFormularioHabitat').textContent =
+                'Modificar hábitat';
+
+            document.getElementById('formularioHabitat').style.display = 'block';
+
+            document.getElementById('formularioHabitat').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        async function eliminarHabitat(habitat) {
+            const confirmar = confirm(
+                `¿Estás seguro de eliminar el hábitat "${habitat.nombre}"?`
+            );
+
+            if (!confirmar) return;
+
+            try {
+                const respuesta = await fetch(
+                    `${API_URL}/api/habitats/${habitat.id_habitat}`,
+                    {
+                        method: 'DELETE',
+                        credentials: 'include'
+                    }
+                );
+
+                const datos = await respuesta.json();
+
+                if (!respuesta.ok) {
+                    throw new Error(datos.mensaje || datos.error ||
+                        'No se pudo eliminar el hábitat.');
+                }
+
+                alert(datos.mensaje || 'Hábitat eliminado correctamente.');
+                await consultarHabitats(true);
+            } catch (error) {
+                console.error('Error al eliminar hábitat:', error);
+                alert(error.message);
+            }
+        }
+
+        function mostrarFormularioAdmin() {
+            const formulario = document.getElementById('formulario-admin');
+
+            if (formulario.style.display === 'block') {
+                cancelarFormularioAdmin();
+                return;
+            }
+
+            // Ocultar los otros apartados
+            document.getElementById('lista-administradores').style.display = 'none';
+            document.getElementById('formulario-password-admin').style.display = 'none';
+
+            formulario.reset();
+            formulario.style.display = 'block';
+            formulario.scrollIntoView({behavior: 'smooth'});
+        }
+        function cancelarFormularioAdmin() {
+            document.getElementById('formulario-admin').reset();
+            document.getElementById('formulario-admin').style.display = 'none';
+        }
+
+        async function crearAdministrador(event) {
+            event.preventDefault();
+
+            const administrador = {
+                nombre_usuario: document.getElementById('nombre-admin').value.trim(),
+                password: document.getElementById('password-admin').value
+            };
+
+            try {
+                const respuesta = await fetch(`${API_URL}/api/admin/usuarios`, {
+                    method: 'POST',
+                    credentials: 'include',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(administrador)
+                });
+
+                const resultado = await respuesta.json();
+
+                if (!respuesta.ok) {
+                    throw new Error(
+                        resultado.mensaje || resultado.error ||
+                        'No se pudo crear el administrador.'
+                    );
+                }
+
+                alert(resultado.mensaje || 'Administrador creado correctamente.');
+
+                cancelarFormularioAdmin();
+
+            } catch (error) {
+                console.error('Error al crear administrador:', error);
+                alert(error.message);
+            }
+        }
+
+        async function consultarAdministradores() {
+            const contenedor = document.getElementById('lista-administradores');
+            const lista = document.getElementById('contenedor-administradores');
+
+            if (contenedor.style.display === 'block') {
+                contenedor.style.display = 'none';
+                return;
+            }
+
+            document.getElementById('formulario-admin').style.display = 'none';
+            document.getElementById('formulario-password-admin').style.display = 'none';
+
+            contenedor.style.display = 'block';
+            lista.textContent = 'Consultando administradores...';
+
+            try {
+                const respuesta = await fetch(`${API_URL}/api/admin/usuarios`, {
+                    method: 'GET',
+                    credentials: 'include'
+                });
+
+                const administradores = await respuesta.json();
+
+                if (!respuesta.ok) {
+                    throw new Error(
+                        administradores.mensaje ||
+                        administradores.error ||
+                        'No se pudieron consultar los administradores.'
+                    );
+                }
+
+                lista.innerHTML = '';
+
+                if (!Array.isArray(administradores) || administradores.length === 0) {
+                    lista.textContent = 'No hay administradores registrados.';
+                    return;
+                }
+
+                administradores.forEach(admin => {
+                    const tarjeta = document.createElement('div');
+                    tarjeta.className = 'tarjeta-admin';
+
+                    const nombre = document.createElement('h4');
+                    nombre.textContent = admin.nombre_usuario;
+
+                    const identificador = document.createElement('p');
+                    identificador.textContent = `ID: ${admin.id_usuario}`;
+
+                    const rol = document.createElement('p');
+                    rol.textContent = `Rol: ${admin.rol}`;
+
+                    const acciones = document.createElement('div');
+                    acciones.className = 'admin-acciones';
+
+                    const btnPassword = document.createElement('button');
+                    btnPassword.type = 'button';
+                    btnPassword.textContent = 'Cambiar contraseña';
+                    btnPassword.addEventListener('click', () => {
+                        mostrarFormularioPassword(admin);
+                    });
+                    acciones.append(btnPassword);
+                    tarjeta.append(nombre, identificador, rol, acciones);
+                    lista.appendChild(tarjeta);
+                });
+
+            } catch (error) {
+                console.error('Error al consultar administradores:', error);
+                lista.textContent = error.message;
+            }
+        }
+
+        function mostrarFormularioPassword(admin) {
+            document.getElementById('formulario-admin').style.display = 'none';
+            document.getElementById('lista-administradores').style.display = 'none';
+
+            const formulario = document.getElementById('formulario-password-admin');
+
+            formulario.reset();
+
+            document.getElementById('id-admin-password').value = admin.id_usuario;
+
+            formulario.style.display = 'block';
+            formulario.scrollIntoView({behavior: 'smooth'});
+        }
+
+        function cancelarPasswordAdmin() {
+            document.getElementById('formulario-password-admin').reset();
+            document.getElementById('formulario-password-admin').style.display = 'none';
+        }
+
+        async function cambiarPasswordAdmin(event) {
+            event.preventDefault();
+
+            const id = document.getElementById('id-admin-password').value;
+            const password = document.getElementById('nueva-password-admin').value;
+            const confirmar = document.getElementById('confirmar-password-admin').value;
+
+            if (password.length < 8) {
+                alert('La contraseña debe tener al menos 8 caracteres.');
+                return;
+            }
+
+            if (password !== confirmar) {
+                alert('Las contraseñas no coinciden.');
+                return;
+            }
+
+            try {
+                const respuesta = await fetch(
+                    `${API_URL}/api/admin/usuarios/${id}/password`,
+                    {
+                        method: 'PUT',
+                        credentials: 'include',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({password})
+                    }
+                );
+
+                const resultado = await respuesta.json();
+
+                if (!respuesta.ok) {
+                    throw new Error(
+                        resultado.mensaje ||
+                        resultado.error ||
+                        'No se pudo cambiar la contraseña.'
+                    );
+                }
+
+                alert(resultado.mensaje || 'Contraseña actualizada correctamente.');
+
+                cancelarPasswordAdmin();
+
+            } catch (error) {
+                console.error('Error al cambiar contraseña:', error);
+                alert(error.message);
+            }
+        }
+
+        async function verificarAdministrador() {
+            const panel = document.querySelector('main');
+            panel.style.display = 'none';
+
+            try {
+                const respuesta = await fetch(`${API_URL}/api/sesion`, {
+                    method: 'GET',
+                    credentials: 'include'
+                });
+
+                if (!respuesta.ok) {
+                    alert('Debes iniciar sesión para acceder al panel.');
+                    window.location.replace('Econaku.html');
+                    return;
+                }
+
+                const datos = await respuesta.json();
+
+                if (!datos.usuario || datos.usuario.rol !== 'admin') {
+                    alert('No tienes permisos de administrador.');
+                    window.location.replace('Econaku.html');
+                    return;
+                }
+
+                document.querySelector('.panel h2').textContent =
+                    `Bienvenido, ${datos.usuario.nombre_usuario}`;
+
+                panel.style.display = 'block';
+
+            } catch (error) {
+                alert('No se pudo verificar tu sesión.');
+                window.location.replace('Econaku.html');
+            }
+        }
+
+        verificarAdministrador();
+    </script>
 </body>
-</html>
 
+</html>
