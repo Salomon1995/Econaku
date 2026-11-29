@@ -902,10 +902,112 @@
 
 
     }
+
+
+    /* ================================
+       SPLASH SCREEN ECONAKÚ
+       ================================ */
+    #splash-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at 50% 40%, #fffde7 0%, #fcf8f2 45%, #e8f5e9 100%);
+      transition: opacity .7s ease, visibility .7s ease;
+    }
+
+    #splash-screen.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .splash-content {
+      text-align: center;
+      padding: 2rem;
+      animation: splashEnter .9s ease-out;
+    }
+
+    .splash-logo {
+      width: min(180px, 45vw);
+      height: min(180px, 45vw);
+      margin: 0 auto 1rem;
+      border: 5px solid var(--ink-color);
+      border-radius: 50%;
+      background: var(--crayon-yellow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 7px 7px 0 var(--ink-color);
+      font-size: clamp(4rem, 15vw, 7rem);
+      animation: splashFloat 1.8s ease-in-out infinite alternate;
+    }
+
+    .splash-title {
+      font-size: clamp(2.2rem, 9vw, 4.5rem);
+      color: var(--crayon-dark-green);
+      text-shadow: 3px 3px 0 #fff;
+      margin-bottom: .3rem;
+    }
+
+    .splash-subtitle {
+      font-size: clamp(.95rem, 3vw, 1.25rem);
+      font-weight: 700;
+      color: #5d4037;
+    }
+
+    .splash-loading {
+      width: 170px;
+      height: 12px;
+      margin: 1.4rem auto 0;
+      border: 3px solid var(--ink-color);
+      border-radius: 20px;
+      background: white;
+      overflow: hidden;
+      box-shadow: 3px 3px 0 var(--ink-color);
+    }
+
+    .splash-loading::after {
+      content: "";
+      display: block;
+      width: 45%;
+      height: 100%;
+      background: var(--crayon-green);
+      border-radius: inherit;
+      animation: splashLoading 1.3s ease-in-out infinite;
+    }
+
+    @keyframes splashEnter {
+      from { opacity: 0; transform: scale(.85) translateY(15px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    @keyframes splashFloat {
+      from { transform: translateY(0) rotate(-2deg); }
+      to { transform: translateY(-8px) rotate(2deg); }
+    }
+
+    @keyframes splashLoading {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(240%); }
+    }
+
   </style>
 </head>
 
 <body>
+
+  <div id="splash-screen" aria-label="Cargando Econakú">
+    <div class="splash-content">
+      <div class="splash-logo">🌿</div>
+      <h1 class="splash-title">Econakú</h1>
+      <p class="splash-subtitle">Explorando la biodiversidad de Misantla</p>
+      <div class="splash-loading" aria-hidden="true"></div>
+    </div>
+  </div>
 
   <audio id="bg-music"></audio>
   <div id="battle-flash"></div>
@@ -2962,6 +3064,14 @@
     }
 
     iniciarAplicacion();
+
+    // Ocultar la pantalla de bienvenida después de cargar la aplicación.
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        const splash = document.getElementById('splash-screen');
+        if (splash) splash.classList.add('hidden');
+      }, 2500);
+    });
   </script>
 </body>
 
